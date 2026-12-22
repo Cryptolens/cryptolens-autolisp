@@ -1,6 +1,10 @@
-# cryptolens-autolisp
+# Devolens Software Licensing for AutoLISP
 
-This repository contains a .NET wrapper around the C# functions that can be used in AutoLISP.
+[Devolens](https://devolens.com/) (formerly Cryptolens) helps you license AutoLISP applications for AutoCAD. This .NET wrapper lets you verify a signed license file from your AutoLISP code.
+
+For example, if your customer works on a computer without internet access, you can [get its machine code](#get-machine-code), activate the license in the Devolens dashboard and send the customer the resulting `.skm` file.
+
+Before running a licensed command, your application can [verify the file](#check-license) and [check the expiration date](#check-expiration-date).
 
 ## Examples
 ### Initialize the library
